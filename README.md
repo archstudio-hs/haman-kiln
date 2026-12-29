@@ -1,20 +1,16 @@
 <div align="center">
 
 <h1 align="center">함안 우거리 토기가마 3D 복원</h1>
-<h3 align="center">Ⅳ-2호 가마의 재임과 소성, 냉각을 직접 눌러 보는 자료</h3>
+<h3 align="center">Ⅳ-2호 가마의 재임과 소성, 냉각</h3>
 
 <strong>3D Reconstruction of a Pottery Kiln at Ugeo-ri, Haman · 咸安于巨里土器窯の3D復元</strong>
 
 
-<sub>日本語をご利用の方は、<a href="#05-english--日本語"><b>05. English / 日本語</b></a> の「日本語」を開いてください。</sub>
+<sub>日本語版は、<a href="#05-english--日本語"><b>05. English / 日本語</b></a> の「日本語」からご覧ください。</sub>
 
-<br>
+<a href="https://archstudio-hs.github.io/haman-kiln/"><img src="docs/img/btn-view.svg" height="75" alt="3D 가마 바로 보기"></a>
 
-<a href="https://archstudio-hs.github.io/haman-kiln"><img src="docs/img/btn-view.svg" height="75" alt="3D 가마 바로 보기"></a>
-
-<br>
-
-<a href="https://archstudio-hs.github.io/haman-kiln"><img src="docs/img/hero.webp" width="100%" alt="언덕 경사면에 만든 함안 우거리 Ⅳ-2호 가마의 3D 복원"></a>
+<a href="https://archstudio-hs.github.io/haman-kiln/"><img src="docs/img/fire.webp" width="100%" alt="불을 지핀 함안 우거리 Ⅳ-2호 가마의 3D 복원"></a>
 
 </div>
 
@@ -24,37 +20,26 @@
 
 삼국시대 함안 우거리 **Ⅳ-2호 토기가마**의 구조와 소성기법을 시각적으로 이해하기 위해 제작한 인터랙티브 3D 복원 모델입니다.
 
-발굴조사 자료와 고고학적 연구 성과를 바탕으로 가마의 구조, 토기의 **재임 방식**, **소성 및 냉각 과정**, 가마 내부 **위치에 따른 색조 차이**를 재현하였습니다. 설치 없이 휴대폰과 컴퓨터에서 바로 열립니다.
+발굴조사 자료와 고고학적 연구 성과를 바탕으로 가마의 구조, 토기의 재임 방식, 소성 및 냉각 과정, 가마 내부 위치에 따른 색조 차이를 재현하였습니다.
 
 본 모델은 「함안 우거리 토기가마의 소성기법 연구」(『한국고고학보』 2026권 4호)의 이해를 돕기 위한 연구 보조 자료입니다.
 
-### 1.1 볼 수 있는 내용
-
-| 단계 | 설명 |
-|:---|:---|
-| **재임** | 빈 가마의 경사(A~E구역)를 확인한 뒤, 토기를 아래 단부터 한 단씩 쌓는 과정 |
-| **소성·냉각** | 환원 상태에서 회색을 띠는 과정과, 식는 동안 들어온 산소로 겉면이 적색으로 변하는 재산화 |
-| **위치별 색조** | 토기 7점의 색이 놓인 위치에 따라 달라진 이유 |
-
-### 1.2 보는 순서
-
-<table width="100%">
+<table>
   <tr>
-    <td align="center" width="33%">
-      <b>STEP 01</b><br>
-      <strong>재임</strong><br>
-      <sub>경사 확인·토기 쌓기</sub>
-    </td>
-    <td align="center" width="34%">
-      <b>STEP 02</b><br>
-      <strong>소성·냉각</strong><br>
-      <sub>환원·재산화</sub>
-    </td>
-    <td align="center" width="33%">
-      <b>STEP 03</b><br>
-      <strong>위치별 색조</strong><br>
-      <sub>회흔·중첩·산소의 영향</sub>
-    </td>
+    <th width="190" align="left">단계</th>
+    <th width="640" align="left">내용</th>
+  </tr>
+  <tr>
+    <td nowrap><b>재임</b></td>
+    <td>빈 가마의 경사를 확인한 뒤, 토기를 아래 단부터 한 단씩 쌓는 과정</td>
+  </tr>
+  <tr>
+    <td nowrap><b>소성·냉각</b></td>
+    <td>환원 상태에서 회색을 띠는 과정과, 식는 동안 들어온 산소로 겉면이 적색으로 변하는 재산화</td>
+  </tr>
+  <tr>
+    <td nowrap><b>위치별 색조</b></td>
+    <td>토기의 색이 놓인 위치에 따라 달라진 이유</td>
   </tr>
 </table>
 
@@ -62,45 +47,61 @@
 
 ## 02. 이용 방법
 
-1. **[3D 가마](https://archstudio-hs.github.io/haman-kiln)** 를 엽니다. 논문에 실린 QR코드로도 열 수 있습니다.
-2. **다음**을 누르면 한 단계씩 진행됩니다. **이전**을 누르면 앞 단계로 돌아갑니다.
-3. 위쪽의 **재임 · 소성·냉각 · 위치별 색조**를 누르면 원하는 부분으로 바로 이동합니다.
-4. 스피커 단추로 소리를 켜고 끌 수 있습니다.
-
-| 항목 | 내용 |
-|:---|:---|
-| **이용 기기** | 휴대폰·태블릿·컴퓨터 |
-| **화면** | 좁은 화면은 세로형, 넓은 화면은 가로형으로 자동 전환 |
-| **설치** | 필요 없음 |
+<table>
+  <tr>
+    <th width="190" align="left">항목</th>
+    <th width="640" align="left">내용</th>
+  </tr>
+  <tr>
+    <td nowrap><b>열기</b></td>
+    <td><a href="https://archstudio-hs.github.io/haman-kiln/">3D 가마 페이지</a> 또는 논문에 실린 QR코드</td>
+  </tr>
+  <tr>
+    <td nowrap><b>넘기기</b></td>
+    <td><b>다음</b>과 <b>이전</b>으로 한 단계씩 이동</td>
+  </tr>
+  <tr>
+    <td nowrap><b>바로 가기</b></td>
+    <td>위쪽의 <b>재임 · 소성·냉각 · 위치별 색조</b>를 눌러 이동</td>
+  </tr>
+  <tr>
+    <td nowrap><b>소리</b></td>
+    <td>스피커 단추로 켜고 끄기</td>
+  </tr>
+  <tr>
+    <td nowrap><b>이용 기기</b></td>
+    <td>휴대폰·태블릿·컴퓨터 (설치 필요 없음)</td>
+  </tr>
+</table>
 
 ---
 
 ## 03. 복원 화면
 
-<table width="100%">
+<table>
   <tr>
-    <th align="center" width="50%">가마 내부</th>
-    <th align="center" width="50%">재임</th>
+    <th width="415" align="center">가마 내부</th>
+    <th width="415" align="center">재임</th>
   </tr>
   <tr>
-    <td align="center" valign="middle"><a href="docs/img/inside.webp"><img src="docs/img/inside.webp" width="100%" alt="소성부 바닥의 A~E구역과 경사각"></a></td>
-    <td align="center" valign="middle"><a href="docs/img/loading.webp"><img src="docs/img/loading.webp" width="100%" alt="단경호, 대호, 파수부호를 놓은 모습"></a></td>
+    <td align="center"><img src="docs/img/inside.webp" width="100%" alt="소성부 바닥의 구역과 경사"></td>
+    <td align="center"><img src="docs/img/loading.webp" width="100%" alt="단경호·소형 토기, 대호, 연질토기의 배치"></td>
   </tr>
   <tr>
-    <td align="center"><sub>소성부 바닥의 구역과 경사</sub></td>
-    <td align="center"><sub>단경호·소형 토기, 대호, 연질토기의 배치</sub></td>
+    <td align="center">소성부 바닥의 구역과 경사</td>
+    <td align="center">단경호·소형 토기, 대호, 연질토기의 배치</td>
   </tr>
   <tr>
-    <th align="center">냉각과 재산화</th>
-    <th align="center">위치별 색조</th>
+    <th width="415" align="center">냉각과 재산화</th>
+    <th width="415" align="center">위치별 색조</th>
   </tr>
   <tr>
-    <td align="center" valign="middle"><a href="docs/img/cooling.webp"><img src="docs/img/cooling.webp" width="100%" alt="화구와 연도부로 산소가 들어와 토기 겉면이 적색으로 변하는 모습"></a></td>
-    <td align="center" valign="middle"><a href="docs/img/color.webp"><img src="docs/img/color.webp" width="100%" alt="회흔이 덮인 부분은 회색으로 남고 드러난 부분은 적색으로 변한 토기"></a></td>
+    <td align="center"><img src="docs/img/cooling.webp" width="100%" alt="화구와 연도부로 들어오는 산소"></td>
+    <td align="center"><img src="docs/img/color.webp" width="100%" alt="회흔이 산화를 막은 부분과 드러난 부분"></td>
   </tr>
   <tr>
-    <td align="center"><sub>화구와 연도부로 들어오는 산소</sub></td>
-    <td align="center"><sub>회흔이 산화를 막은 부분과 드러난 부분</sub></td>
+    <td align="center">화구와 연도부로 들어오는 산소</td>
+    <td align="center">회흔이 산화를 막은 부분과 드러난 부분</td>
   </tr>
 </table>
 
@@ -108,60 +109,150 @@
 
 ## 04. 복원 기준
 
-| 항목 | 내용 |
-|:---|:---|
-| **대상** | 함안 우거리 Ⅳ-2호 가마 |
-| **길이** | 연소부 190cm · 소성부 364cm · 연도부 108cm |
-| **소성부 경사** | A 13° · B 7° · C 28° · D 15° · E 26° |
-| **재임량** | 화면의 24점에 기타 4점을 더해, 한 번에 약 28점으로 복원 |
+<table>
+  <tr>
+    <th width="190" align="left">항목</th>
+    <th width="640" align="left">내용</th>
+  </tr>
+  <tr>
+    <td nowrap><b>대상</b></td>
+    <td>함안 우거리 Ⅳ-2호 가마</td>
+  </tr>
+  <tr>
+    <td nowrap><b>길이</b></td>
+    <td>연소부 190cm · 소성부 364cm · 연도부 108cm</td>
+  </tr>
+  <tr>
+    <td nowrap><b>소성부 경사</b></td>
+    <td>A 13° · B 7° · C 28° · D 15° · E 26°</td>
+  </tr>
+  <tr>
+    <td nowrap><b>재임량</b></td>
+    <td>화면의 24점에 기타 4점을 더해, 한 번에 약 28점으로 복원</td>
+  </tr>
+</table>
 
-> **자료를 볼 때**
->
-> 이 자료는 발굴 자료와 토기의 흔적을 바탕으로 한 **하나의 복원안**입니다. 소성 과정과 색조 변화는 연구 결과에 근거한 모식적 표현이며, 실제 가마 내부의 물리적 소성 시뮬레이션과는 구분됩니다. 언덕과 하늘은 배경으로 넣은 것입니다.
+> 하나의 복원안입니다. 소성 과정과 색조 변화는 연구 결과에 근거한 모식적 표현이며, 실제 가마 내부의 물리적 소성 시뮬레이션과는 구분됩니다. 언덕과 하늘은 배경으로 넣은 것입니다.
 
 ---
 
 ## 05. English / 日本語
 
 <details>
-<summary><b>English — Introduction</b></summary>
+<summary><b>English</b></summary>
 
 <br>
 
-**3D Reconstruction of a Pottery Kiln at Ugeo-ri, Haman, Korea**
+An interactive 3D reconstruction of **Kiln Ⅳ-2** at Ugeo-ri, Haman, Korea, made to help readers understand the structure and firing techniques of the kiln.
 
-This interactive model is supplementary material for the paper “A Study of Firing Techniques at the Pottery Kilns of Ugeo-ri, Haman” (*Hanguk Gogo-Hakbo* 2026, no. 4). It reconstructs Kiln Ⅳ-2 at Ugeo-ri, Haman, and shows step by step how the pottery was stacked, fired and cooled, and why its color differs by position in the kiln.
+It is supplementary material for the paper “A Study of Firing Techniques at the Pottery Kilns of Ugeo-ri, Haman” (*Hanguk Gogo-Hakbo* 2026, no. 4).
 
-- **Stacking** — the floor slope of each zone (A–E) and the pottery placed tier by tier
-- **Firing and cooling** — graying under reduction, then reddening of exposed surfaces by re-oxidation during cooling
-- **Color by position** — seven vessels and the reasons for their colors
+<table>
+  <tr>
+    <th width="190" align="left">Step</th>
+    <th width="640" align="left">Contents</th>
+  </tr>
+  <tr>
+    <td nowrap><b>Loading</b></td>
+    <td>Floor slope of each zone, and the pottery stacked tier by tier</td>
+  </tr>
+  <tr>
+    <td nowrap><b>Firing / Cooling</b></td>
+    <td>Graying under reduction, then reddening of exposed surfaces by re-oxidation during cooling</td>
+  </tr>
+  <tr>
+    <td nowrap><b>Color</b></td>
+    <td>Why the color of the pottery differs by its position in the kiln</td>
+  </tr>
+</table>
 
-It opens in any recent mobile or desktop browser with no installation. The on-screen text is in Korean.
-
-This is one proposed reconstruction. Firing and color changes are schematic, not a physical simulation.
-
-**Open:** [3D kiln](https://archstudio-hs.github.io/haman-kiln)
+> This is one proposed reconstruction. Firing and color changes are schematic, not a physical simulation. The page is available in [Korean](https://archstudio-hs.github.io/haman-kiln/) and [Japanese](https://archstudio-hs.github.io/haman-kiln/ja/).
 
 </details>
 
 <details>
-<summary><b>日本語 — 概要・使い方</b></summary>
+<summary><b>日本語</b></summary>
 
-<br>
+<div align="center">
 
-### 咸安于巨里土器窯の3D復元
+<a href="https://archstudio-hs.github.io/haman-kiln/ja/"><img src="docs/img/btn-view-ja.svg" height="75" alt="3D窯を今すぐ見る"></a>
 
-咸安于巨里で調査された土器窯のうち、**Ⅳ-2号窯**を3Dで復元した、論文（『韓国考古学報』2026年4号）の補助資料です。土器に残る痕跡と窯の構造をもとに、窯詰めから焼成、冷却までの過程と、置かれた位置によって土器の色が異なる理由を、順を追って見ることができます。
+</div>
 
-| 段階 | 内容 |
-|:---|:---|
-| **窯詰め** | 焼成部の傾斜（A～E区域）を確認し、土器を下の段から一段ずつ積む過程 |
-| **焼成・冷却** | 還元状態で灰色になる過程と、冷却中に入った酸素で外面が赤色に変わる再酸化 |
-| **位置による色調** | 土器7点の色が、置かれた位置によって異なる理由 |
+三国時代の咸安于巨里**Ⅳ-2号土器窯**の構造と焼成技法を、視覚的に理解するために制作したインタラクティブな3D復元モデルです。
 
-**使い方：** [3D窯のページ](https://archstudio-hs.github.io/haman-kiln)を開き、下のボタン（다음＝次へ）を押すと一段階ずつ進みます。画面の文字は韓国語です。インストールは不要で、スマートフォンとパソコンの両方で見られます。
+本モデルは、論文「咸安于巨里土器窯の焼成技法研究」（『韓国考古学報』2026年4号、韓国語）の理解を助けるための研究補助資料です。
 
-> 本資料は一つの復元案です。灰や火、酸素の動き、色の変化は、研究結果にもとづく模式的な表現であり、窯内部の物理的なシミュレーションではありません。
+<table>
+  <tr>
+    <th width="190" align="left">段階</th>
+    <th width="640" align="left">内容</th>
+  </tr>
+  <tr>
+    <td nowrap><b>窯詰め</b></td>
+    <td>空の窯の傾斜を確認した後、土器を下段から一段ずつ積む過程</td>
+  </tr>
+  <tr>
+    <td nowrap><b>焼成・冷却</b></td>
+    <td>還元状態で灰色になる過程と、冷却中に入った酸素で外面が赤色に変わる再酸化</td>
+  </tr>
+  <tr>
+    <td nowrap><b>位置別色調</b></td>
+    <td>土器の色が、置かれた位置によって異なる理由</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th width="190" align="left">項目</th>
+    <th width="640" align="left">内容</th>
+  </tr>
+  <tr>
+    <td nowrap><b>開く</b></td>
+    <td><a href="https://archstudio-hs.github.io/haman-kiln/ja/">3D窯のページ（日本語版）</a></td>
+  </tr>
+  <tr>
+    <td nowrap><b>進む・戻る</b></td>
+    <td><b>次へ</b>と<b>戻る</b>で一段階ずつ移動</td>
+  </tr>
+  <tr>
+    <td nowrap><b>項目の移動</b></td>
+    <td>上部の<b>窯詰め・焼成・冷却・位置別色調</b>を押して移動</td>
+  </tr>
+  <tr>
+    <td nowrap><b>音</b></td>
+    <td>スピーカーのボタンで切り替え</td>
+  </tr>
+  <tr>
+    <td nowrap><b>利用端末</b></td>
+    <td>スマートフォン・タブレット・パソコン（インストール不要）</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th width="190" align="left">項目</th>
+    <th width="640" align="left">内容</th>
+  </tr>
+  <tr>
+    <td nowrap><b>対象</b></td>
+    <td>咸安于巨里Ⅳ-2号窯</td>
+  </tr>
+  <tr>
+    <td nowrap><b>長さ</b></td>
+    <td>燃焼部190cm・焼成部364cm・煙道部108cm</td>
+  </tr>
+  <tr>
+    <td nowrap><b>焼成部の傾斜</b></td>
+    <td>A 13°・B 7°・C 28°・D 15°・E 26°</td>
+  </tr>
+  <tr>
+    <td nowrap><b>窯詰めの量</b></td>
+    <td>画面の24点にその他4点を加え、一度に約28点と復元</td>
+  </tr>
+</table>
+
+> 一つの復元案です。焼成の過程と色調の変化は研究結果にもとづく模式的な表現であり、実際の窯内部の物理的な焼成シミュレーションとは異なります。丘と空は背景として加えたものです。
 
 </details>
 
@@ -171,7 +262,7 @@ This is one proposed reconstruction. Firing and color changes are schematic, not
 
 **© 2026 김현수 (Kim Hyun Soo). All rights reserved.**
 
-이 자료의 3D 모델, 화면, 글을 **허락 없이 복제·수정·재배포할 수 없습니다.** 연구나 교육에 인용하실 때는 출처를 적어 주시고, 그림이나 모델을 쓰고 싶으시면 먼저 문의해 주세요.
+이 자료의 3D 모델, 화면, 글을 **허락 없이 복제·수정·재배포할 수 없습니다.** 인용하실 때는 출처를 적어 주시고, 그림이나 모델을 쓰고 싶으시면 먼저 문의해 주세요.
 
 3D 표시에는 [three.js](https://github.com/mrdoob/three.js)(MIT License), 글꼴은 [Pretendard](https://github.com/orioncactus/pretendard)(SIL Open Font License 1.1)를 사용했습니다.
 
